@@ -4,7 +4,7 @@ This project provides a chatbot UI and backend API using:
 - FastAPI backend (`backend.py`)
 - Streamlit frontend (`frontend.py`)
 - LangGraph + LangChain agent flow (`ai_agent.py`)
-- Groq model provider (OpenAI support has been removed)
+
 
 ## Requirements
 - Python `3.11+`
